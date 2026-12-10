@@ -1,9 +1,9 @@
 ### Reda Mikou
 
-Macro sales trader in Paris. EM FX & rates desk experience at **Natixis CIB** and **Attijariwafa CIB**, EDHEC Business School (Master in Management & MSc Data Science).
+Macro sales trader at **Makor Group**, Paris. EM FX & rates desk experience at **Natixis CIB** and **Attijariwafa CIB**, EDHEC Business School (Master in Management & MSc Data Science).
 I price, quote and hedge, then build the models and tools behind it.
 
-**Portfolio & CV → [redgainz.github.io](https://redgainz.github.io/)** · [LinkedIn](https://www.linkedin.com/in/reda-mikou) · reda.mikou@edhec.com
+**Portfolio & CV → [redgainz.github.io](https://redgainz.github.io/)** · [LinkedIn](https://www.linkedin.com/in/reda-mikou-830410253/) · reda.mikou@edhec.com
 
 ---
 
